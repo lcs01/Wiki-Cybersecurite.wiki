@@ -1,0 +1,1 @@
+Tails ou The Amnesic Incognito Live System est une distribution GNU/Linux basée sur la sécurité fondée sur Debian qui a pour but de préserver vie privée et anonymat. Toutes les connexions réseau transitent soit à travers le réseau Tor, soit sont bloquées. Wikipédia
