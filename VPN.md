@@ -1,0 +1,1 @@
+En informatique, un réseau privé virtuel, abrégé VPN – Virtual Private Network, est un système permettant de créer un lien direct entre des ordinateurs distants, en isolant ce trafic. Wikipédia
