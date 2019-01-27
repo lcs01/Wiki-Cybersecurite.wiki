@@ -1,0 +1,1 @@
+Pretty Good Privacy, plus connu sous le sigle PGP, est un logiciel de chiffrement cryptographique, développé et diffusé aux États-Unis par Philip Zimmermann en 1991. PGP se propose de garantir la confidentialité et l'authentification pour la communication des données.
